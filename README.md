@@ -1,2 +1,2 @@
-# ppdd-smkbpm
+# ppdb-smkbpm
 aplikasi penerima didik baru
